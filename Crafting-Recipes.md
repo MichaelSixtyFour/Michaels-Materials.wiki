@@ -1,6 +1,6 @@
 # Grinding
 ## All dusts (except netherite)
-![Any Mortar + Any Ore/Ingot = 1 Dust](https://imgur.com/a/OGys9dO.png)
+![Any Mortar + Any Ore/Ingot = 1 Dust](https://i.imgur.com/69qDqNO.png)
 ## Netherite dust
 
 
